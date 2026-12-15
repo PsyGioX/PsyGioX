@@ -17,7 +17,7 @@
 ```ts
 const PsyGioX = {
   roles:   ["Fullstack Web Developer", "UI/UX Designer", "Digital Creator", "SMM Manager"],
-  studio:  "SP Developer",
+  studio:  "PsyGioX Studios",
   desk:    "Debian Forky + Wayland",
   builds:  ["offline-first PWAs", "Vercel-hosted tools", "PHP engines with admin panels", "streamer tools"],
   vibe:    ["lo-fi", "pastel UI", "glassmorphism", "anime", "open source", "creative coding"],
